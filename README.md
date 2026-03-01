@@ -27,9 +27,9 @@ Technical interviews often ask about HTTP, DNS, browser rendering, and other web
 - [x] **REST APIs** - Resources, endpoints, CRUD operations, versioning, error handling
 - [x] **WebSockets** - Handshake process, bi-directional messaging, connection lifecycle, comparison with polling/SSE
 - [x] **GraphQL** - Queries, mutations, subscriptions, schema types, resolvers, REST vs GraphQL comparison
+- [x] **Authentication** - Sessions/cookies, JWT tokens, OAuth 2.0 flows, security best practices
 
 ### Coming Soon
-- [ ] Authentication - Sessions, JWT, OAuth
 - [ ] Web Security - CORS, XSS, CSRF
 - [ ] Caching Strategies - Browser, CDN, server
 - [ ] Databases - SQL vs NoSQL, indexing

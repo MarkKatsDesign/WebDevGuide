@@ -100,7 +100,7 @@ export const topics: Topic[] = [
 		icon: '🔐',
 		color: 'purple',
 		category: 'Security',
-		implemented: false
+		implemented: true
 	},
 	{
 		slug: 'web-security',

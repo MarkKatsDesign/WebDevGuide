@@ -12,6 +12,7 @@
 	import RestApiTopic from '$lib/components/topics/rest-api/RestApiTopic.svelte';
 	import WebSocketsTopic from '$lib/components/topics/websockets/WebSocketsTopic.svelte';
 	import GraphQlTopic from '$lib/components/topics/graphql/GraphQlTopic.svelte';
+	import AuthenticationTopic from '$lib/components/topics/authentication/AuthenticationTopic.svelte';
 
 	export let data: PageData;
 
@@ -26,7 +27,8 @@
 		'event-loop': EventLoopTopic,
 		'rest-api': RestApiTopic,
 		'websockets': WebSocketsTopic,
-		'graphql': GraphQlTopic
+		'graphql': GraphQlTopic,
+		'authentication': AuthenticationTopic
 	};
 </script>
 
