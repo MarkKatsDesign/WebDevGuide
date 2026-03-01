@@ -28,6 +28,7 @@ Technical interviews often ask about HTTP, DNS, browser rendering, and other web
 - [x] **WebSockets** - Handshake process, bi-directional messaging, connection lifecycle, comparison with polling/SSE
 - [x] **GraphQL** - Queries, mutations, subscriptions, schema types, resolvers, REST vs GraphQL comparison
 - [x] **Authentication** - Sessions/cookies, JWT tokens, OAuth 2.0 flows, security best practices
+- [x] **Web Security** - CORS, XSS (Reflected/Stored/DOM), CSRF, CSP headers, SQL injection, clickjacking, IDOR
 
 ### Coming Soon
 - [ ] Web Security - CORS, XSS, CSRF

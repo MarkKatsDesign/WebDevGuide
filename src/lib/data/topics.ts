@@ -109,7 +109,7 @@ export const topics: Topic[] = [
 		icon: '🛡️',
 		color: 'orange',
 		category: 'Security',
-		implemented: false
+		implemented: true
 	},
 
 	// Phase 5: Architecture

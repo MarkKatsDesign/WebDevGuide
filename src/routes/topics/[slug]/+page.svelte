@@ -13,6 +13,7 @@
 	import WebSocketsTopic from '$lib/components/topics/websockets/WebSocketsTopic.svelte';
 	import GraphQlTopic from '$lib/components/topics/graphql/GraphQlTopic.svelte';
 	import AuthenticationTopic from '$lib/components/topics/authentication/AuthenticationTopic.svelte';
+	import WebSecurityTopic from '$lib/components/topics/web-security/WebSecurityTopic.svelte';
 
 	export let data: PageData;
 
@@ -28,7 +29,8 @@
 		'rest-api': RestApiTopic,
 		'websockets': WebSocketsTopic,
 		'graphql': GraphQlTopic,
-		'authentication': AuthenticationTopic
+		'authentication': AuthenticationTopic,
+		'web-security': WebSecurityTopic
 	};
 </script>
 
